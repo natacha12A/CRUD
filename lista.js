@@ -30,7 +30,7 @@ async function listarFilmes() {
                         <td>
                             <button class="btn-edit" onclick="editarFilme(${game.id}, '${game.titulo}', '${game.genero}', '${game.ano_lancamento}', '${game.data_locacao}')">Editar</button>
                             <button class="btn-delete" onclick="apagarFilme(${game.id})">Apagar</button>
-                        </td>
+                        </td> 
                      </tr>`;
         });
 
