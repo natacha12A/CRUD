@@ -19,11 +19,32 @@
         <br><br>
 
         <div id="resultado-lista"></div>
+
+            <div id="form-edicao" style="display:none; margin-top:20px; padding:20px; background:#3a2470; border-radius:10px;">
+                <h3>Editar Game</h3>
+
+                <input type="hidden" id="edit-id">
+
+                <label>Título</label>
+                <input type="text" id="edit-titulo" class="edit-input"><br><br>
+
+                <label>Gênero</label>
+                <input type="text" id="edit-genero" class="edit-input"><br><br>
+
+                <label>Ano de Lançamento</label>
+                <input type="text" id="edit-ano" class="edit-input"><br><br>
+
+                <label>Data de Locação</label>
+                <input type="date" id="edit-data" class="edit-input"><br><br>
+
+                <button onclick="salvarEdicao()" class="btn-full">Salvar Alterações</button>
+            </div>
+
         
         <footer>
             <a href="index.html" class="nav-link">Início</a>
             <span style="color: #6e6e73; margin: 0 0.5rem;">|</span>
-            <a href="cadastro.html" class="nav-link">Voltar para o cadastro</a>
+            <a href="cadastroGames.html" class="nav-link">Voltar para o cadastro</a>
         </footer>
         </div>
 

@@ -78,6 +78,7 @@ button.btn {
     font-weight: bold;
     cursor: pointer;
     transition: 0.3s;
+    margin-top: 1.5rem;
 }
 
 button.btn:hover {
